@@ -23,7 +23,7 @@ Sentinel is an advanced, production-ready Distributed Denial-of-Service (DDoS) d
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/AliMusaRizvi/DDos-Detection-and-Mitigation-System.git
+git clone https://github.com/DDos-Detection-and-Mitigation-System.git
 cd "DDos-Detection-and-Mitigation-System"
 ```
 
@@ -147,4 +147,4 @@ Both commands should pass before deployment.
 6. **Documentation:** Full system architecture mapped and recorded.
 
 ---
-*Developed by Ali Musa Rizvi for the advanced mitigation of volumetric and application-layer distributed attacks.*
+*Developed by Tarak for the advanced mitigation of volumetric and application-layer distributed attacks.*
